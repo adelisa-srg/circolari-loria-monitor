@@ -1,20 +1,28 @@
 {
-  "last_update": "2026-12-09T18:33:10.504786+00:00",
+  "last_update": "2026-12-10T20:24:03.741019+00:00",
   "site": "Istituto Comprensivo via Moisè Loria",
   "circulars_url": "https://www.icsmoiseloria.edu.it/pvw2/app/default/index.php?cerca=primaria&categoria=0&tipo=comunicati&storico=on",
   "news_url": "https://www.icsmoiseloria.edu.it/archivio-news",
   "circular": {
-    "id": "https://web.spaggiari.eu/sdg2/Documenti/BachecaCvv/MIME0288/4u081k4079?download=1",
+    "id": "https://web.spaggiari.eu/sdg2/Documenti/BachecaCvv/MIME0288/uhi43t9vv3?download=1",
     "type": "circular",
-    "title": "PRIMARIA SECONDARIA ALUNNI Circ_18_Ponte di Sant'Ambrogio",
-    "circular_date": "03/12/2026",
-    "published_date": "03/12/2026",
+    "title": "PRIMARIA ALUNNI Circ.N.25 - Canti di Natale 21 dicembre",
+    "circular_date": "10/12/2026",
+    "published_date": "10/12/2026",
     "tipologia": "Tutto il personale, Riservata",
-    "attachment_name": "PRIMARIA SECONDARIA Circ_18_Ponte di Sant'Ambrogio.pdf",
-    "link": "https://web.spaggiari.eu/sdg2/Documenti/BachecaCvv/MIME0288/4u081k4079?download=1",
+    "attachment_name": "PRIMARIA Circ_25_Canti di Natale 21 dicembre.pdf",
+    "link": "https://web.spaggiari.eu/sdg2/Documenti/BachecaCvv/MIME0288/uhi43t9vv3?download=1",
     "source_url": "https://www.icsmoiseloria.edu.it/pvw2/app/default/index.php?cerca=primaria&categoria=0&tipo=comunicati&storico=on"
   },
   "news": [
+    {
+      "id": "https://www.icsmoiseloria.edu.it/pagine/carlo-porta-web-radio---nuova-puntata-4",
+      "type": "news",
+      "title": "Carlo Porta Web Radio - Nuova puntata!",
+      "date": "",
+      "link": "https://www.icsmoiseloria.edu.it/pagine/carlo-porta-web-radio---nuova-puntata-4",
+      "source_url": "https://www.icsmoiseloria.edu.it/archivio-news"
+    },
     {
       "id": "https://www.icsmoiseloria.edu.it/pagine/save-the-date-sabato-12-dicembre",
       "type": "news",
@@ -86,14 +94,6 @@
       "date": "",
       "link": "https://www.icsmoiseloria.edu.it/pagine/la-nostra-scuola--centro-di-preparazione-cambridge-english",
       "source_url": "https://www.icsmoiseloria.edu.it/archivio-news"
-    },
-    {
-      "id": "https://www.icsmoiseloria.edu.it/pagine/orari-apertura-segreteria",
-      "type": "news",
-      "title": "Orari apertura segreteria",
-      "date": "",
-      "link": "https://www.icsmoiseloria.edu.it/pagine/orari-apertura-segreteria",
-      "source_url": "https://www.icsmoiseloria.edu.it/archivio-news"
     }
   ],
   "external_sources": {
@@ -108,7 +108,7 @@
         "title": "Pre-scuola e giochi serali - Scuole primarie",
         "url": "https://www.comune.milano.it/servizi/scuola/pre-scuola-e-giochi-serali-scuole-primarie",
         "hash": "2cc6fde2ee998e2aa7def7fd20a45ebab57a8b6b60c8b331196b99ca05e17161",
-        "checked_at": "2026-12-09T18:33:10.504479+00:00",
+        "checked_at": "2026-12-10T20:24:03.740681+00:00",
         "preview": "Selezione lingua: lingua selezionata Arabo Cinese (semplificato) Francese Giapponese Greco Inglese Italiano Russo Spagnolo Tedesco Segnalazioni al Fascicolo del Cittadino Barra di ricerca Nascondi navigazione Servizi Notizie Amministrazione Argomenti Ambiente e Animali Anagrafe Casa Cultura Edilizia Giovani Impresa Lavoro e Formazione Milano accessibile Mobilità Partecipazione civica Patrimonio immobiliare Polizia locale e sicurezza Rigenerazione urbana Scuola Servizi funebri Spazio pubblico Sport Statistica Tributi Volontariato Welfare Ricerca Barra di ricerca Home / Servizi / Scuola / Pre-scuola e giochi serali scuole primarie Pre-scuola e giochi serali scuole primarie Graduatorie Iscrizio"
       },
       "last_error": null
